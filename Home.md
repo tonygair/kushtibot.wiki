@@ -4,9 +4,12 @@ I want kushtibot to be energy efficiency software that manages the heating, ligh
 
 This is an unashamed attempt to make a easy to use software system to reduce carbon footprint and energy costs whilst also keeping the capital costs of such a system as low as it can go!
 
-It depends on  
+It depends on
+
 1)  GNOGA cross platform web application software by David Botton at www.gnoga.com.
+
 2)  COMPONENTS library by Dmitri Kazakov http://www.dmitry-kazakov.de/ada/components.htm
+
 3) ada_open_zwave at https://github.com/tonygair/ada_open_zwave.git written by Jeffrey R Carter.
 
 Beware I am writing as I go along and I have started this repository early as whilst I am an enthusiastic programmer, the challenge is great. 
